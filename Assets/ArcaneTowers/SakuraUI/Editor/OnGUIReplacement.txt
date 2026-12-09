@@ -1,0 +1,144 @@
+    // Sakura UI visual layer. Original game state, card logic and Restart are preserved.
+    private void OnGUI()
+    {
+        if (headerStyle == null)
+        {
+            headerStyle = new GUIStyle(GUI.skin.label) { fontSize = 22, fontStyle = FontStyle.Bold, alignment = TextAnchor.MiddleCenter };
+            headerStyle.normal.textColor = new Color(1f, .94f, .76f);
+            smallStyle = new GUIStyle(GUI.skin.label) { fontSize = 13, alignment = TextAnchor.MiddleCenter };
+            smallStyle.normal.textColor = Color.white;
+        }
+
+        float sw = Screen.width;
+        float sh = Screen.height;
+        float mid = sw * .5f;
+        float uiScale = Mathf.Clamp(sw / 1080f, .65f, 1.15f);
+        float panelH = 55f * uiScale;
+        int remaining = Mathf.Max(0, Mathf.CeilToInt(timeRemaining));
+        int minutes = remaining / 60;
+        int seconds = remaining % 60;
+
+        SakuraPanel(new Rect(8, 7, Mathf.Min(sw * .31f, 295f * uiScale), panelH), new Color(.16f, .26f, .32f, .96f));
+        SakuraPanel(new Rect(sw - Mathf.Min(sw * .31f, 295f * uiScale) - 8, 7, Mathf.Min(sw * .31f, 295f * uiScale), panelH), new Color(.44f, .20f, .29f, .96f));
+        SakuraText(new Rect(11, 8, Mathf.Min(sw * .31f, 295f * uiScale) - 6, panelH * .43f), "СИНЯ КОМАНДА  ⚡ " + playerEnergy.ToString("0.0") + "/10", 12, true);
+        SakuraText(new Rect(11, 9 + panelH * .40f, Mathf.Min(sw * .31f, 295f * uiScale) - 6, panelH * .52f), TowerSummary(playerTowers), 11, false);
+        SakuraText(new Rect(sw - Mathf.Min(sw * .31f, 295f * uiScale) - 5, 8, Mathf.Min(sw * .31f, 295f * uiScale) - 6, panelH * .43f), "ЧЕРВОНА КОМАНДА  ⚡ " + enemyEnergy.ToString("0.0") + "/10", 12, true);
+        SakuraText(new Rect(sw - Mathf.Min(sw * .31f, 295f * uiScale) - 5, 9 + panelH * .40f, Mathf.Min(sw * .31f, 295f * uiScale) - 6, panelH * .52f), TowerSummary(enemyTowers), 11, false);
+
+        SakuraPanel(new Rect(mid - 58f * uiScale, 5, 116f * uiScale, 45f * uiScale), new Color(.15f, .20f, .30f, .98f));
+        SakuraText(new Rect(mid - 55f * uiScale, 6, 110f * uiScale, 42f * uiScale), minutes.ToString("00") + ":" + seconds.ToString("00"), 24, true);
+
+        if (!finished)
+        {
+            if (playerDeck == null || playerDeck.Count < 4)
+            {
+                SakuraText(new Rect(0, sh - 80, sw, 35), "Колода ще не готова", 16, false);
+                return;
+            }
+            float cardGap = 7f * uiScale;
+            float cardW = Mathf.Min(105f * uiScale, (sw - 32f - cardGap * 3f) / 4f);
+            float cardH = Mathf.Min(128f * uiScale, sh * .27f);
+            float deckW = 4f * cardW + 3f * cardGap;
+            float startX = mid - deckW * .5f;
+            float deckY = sh - cardH - 9f;
+            SakuraPanel(new Rect(startX - 8, deckY - 22f * uiScale, deckW + 16, cardH + 28f * uiScale), new Color(.15f, .20f, .28f, .90f));
+            SakuraText(new Rect(startX, deckY - 22f * uiScale, deckW, 22f * uiScale),
+                selected.HasValue ? "ОБРАНО: " + Names[(int)selected.Value] + " — натисни на поле" : "ОБЕРИ КАРТКУ", 12, true);
+            for (int i = 0; i < 4; i++)
+            {
+                ArcaneCard c = playerDeck[i];
+                Rect r = new Rect(startX + i * (cardW + cardGap), deckY, cardW, cardH);
+                bool affordable = playerEnergy >= Costs[(int)c];
+                bool isSelected = selected.HasValue && selected.Value == c;
+                SakuraPanel(r, isSelected ? new Color(.44f, .35f, .17f, 1f) : new Color(.13f, .20f, .29f, .97f));
+                Texture2D picture = Resources.Load<Texture2D>("ArcaneSakuraUI/" + c.ToString());
+                if (picture != null)
+                {
+                    Rect art = new Rect(r.x + 5, r.y + 5, r.width - 10, Mathf.Max(20, r.height - 39f * uiScale));
+                    GUI.DrawTexture(art, picture, ScaleMode.ScaleToFit, true);
+                }
+                SakuraText(new Rect(r.x + 3, r.yMax - 34f * uiScale, r.width - 6, 17f * uiScale), Names[(int)c], 10, true);
+                SakuraText(new Rect(r.x + 3, r.yMax - 19f * uiScale, r.width - 6, 17f * uiScale), "⚡ " + Costs[(int)c], 12, true);
+                if (!affordable) SakuraTint(r, new Color(.08f, .10f, .13f, .53f));
+                if (isSelected) SakuraOutline(r, new Color(1f, .84f, .39f));
+                GUI.enabled = affordable;
+                if (GUI.Button(r, GUIContent.none, GUIStyle.none)) selected = c;
+                GUI.enabled = true;
+            }
+
+            bool leftOpen = enemyTowers != null && enemyTowers.Length > 0 && enemyTowers[0] != null && !enemyTowers[0].Alive;
+            bool rightOpen = enemyTowers != null && enemyTowers.Length > 1 && enemyTowers[1] != null && !enemyTowers[1].Alive;
+            if (leftOpen || rightOpen)
+                SakuraText(new Rect(mid - 170, 53, 340, 26),
+                    leftOpen && rightOpen ? "Висадка за обома мостами відкрита" :
+                    (leftOpen ? "Висадка за лівим мостом відкрита" : "Висадка за правим мостом відкрита"), 12, true);
+
+            Event e = Event.current;
+            if (selected.HasValue && arenaCamera != null && e.type == EventType.MouseDown && e.button == 0 &&
+                e.mousePosition.y > 55f && e.mousePosition.y < deckY - 5f)
+            {
+                Ray ray = arenaCamera.ScreenPointToRay(new Vector3(e.mousePosition.x, sh - e.mousePosition.y, 0));
+                Plane ground = new Plane(Vector3.up, Vector3.zero);
+                float distance;
+                if (ground.Raycast(ray, out distance))
+                {
+                    Vector3 at = ray.GetPoint(distance);
+                    if (Mathf.Abs(at.x) <= 8.8f && Mathf.Abs(at.z) <= 14.8f && PlayCard(ArcaneTeam.Player, selected.Value, at))
+                        selected = null;
+                }
+                e.Use();
+            }
+        }
+        else
+        {
+            Rect finishPanel = new Rect(mid - Mathf.Min(190, sw * .45f), sh * .38f, Mathf.Min(380, sw * .9f), 162);
+            SakuraPanel(finishPanel, new Color(.16f, .20f, .31f, .98f));
+            SakuraText(new Rect(finishPanel.x + 5, finishPanel.y + 18, finishPanel.width - 10, 58), result, 23, true);
+            if (GUI.Button(new Rect(mid - 92, finishPanel.y + 100, 184, 42), "ГРАТИ ЗНОВУ")) Restart();
+        }
+    }
+
+    private static Texture2D sakuraPixel;
+    private static Texture2D SakuraPixel
+    {
+        get
+        {
+            if (sakuraPixel == null)
+            {
+                sakuraPixel = new Texture2D(1, 1, TextureFormat.RGBA32, false);
+                sakuraPixel.SetPixel(0, 0, Color.white);
+                sakuraPixel.Apply();
+            }
+            return sakuraPixel;
+        }
+    }
+    private static void SakuraTint(Rect r, Color c)
+    {
+        Color old = GUI.color;
+        GUI.color = c;
+        GUI.DrawTexture(r, SakuraPixel);
+        GUI.color = old;
+    }
+    private static void SakuraOutline(Rect r, Color c)
+    {
+        SakuraTint(new Rect(r.x, r.y, r.width, 3), c);
+        SakuraTint(new Rect(r.x, r.yMax - 3, r.width, 3), c);
+        SakuraTint(new Rect(r.x, r.y, 3, r.height), c);
+        SakuraTint(new Rect(r.xMax - 3, r.y, 3, r.height), c);
+    }
+    private static void SakuraPanel(Rect r, Color fill)
+    {
+        SakuraTint(r, new Color(.88f, .73f, .53f, 1f));
+        SakuraTint(new Rect(r.x + 2, r.y + 2, r.width - 4, r.height - 4), fill);
+    }
+    private static void SakuraText(Rect r, string message, int size, bool bold)
+    {
+        GUIStyle style = new GUIStyle(GUI.skin.label);
+        style.alignment = TextAnchor.MiddleCenter;
+        style.fontSize = Mathf.Max(8, Mathf.RoundToInt(size * Mathf.Clamp(Screen.width / 1000f, .72f, 1.1f)));
+        style.fontStyle = bold ? FontStyle.Bold : FontStyle.Normal;
+        style.normal.textColor = new Color(1f, .95f, .84f);
+        style.clipping = TextClipping.Clip;
+        GUI.Label(r, message, style);
+    }
+

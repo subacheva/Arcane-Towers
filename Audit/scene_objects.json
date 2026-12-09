@@ -1,0 +1,1581 @@
+{
+  "Assets/_Recovery/0 (1).unity": [],
+  "Assets/_Recovery/0.unity": [
+    {
+      "fileID": "46578857",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "83865498",
+      "name": "PlayerFortress",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Buildings/Tower.cs"
+      ]
+    },
+    {
+      "fileID": "165360542",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "203079216",
+      "name": "ArenaGround",
+      "components": [
+        "Unity classID 65",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "311265884",
+      "name": "RightBridge",
+      "components": [
+        "Unity classID 65",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "330585543",
+      "name": "Main Camera",
+      "components": [
+        "Unity classID 81",
+        "Unity classID 20",
+        "Unity classID 4",
+        "UNRESOLVED a79441f348de89743a2939f4d699eac1"
+      ]
+    },
+    {
+      "fileID": "410087039",
+      "name": "Directional Light",
+      "components": [
+        "Unity classID 108",
+        "Unity classID 4",
+        "UNRESOLVED 474bcb49853aa07438625e644c072ee6"
+      ]
+    },
+    {
+      "fileID": "604004982",
+      "name": "PlayerRightTower",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Buildings/Tower.cs"
+      ]
+    },
+    {
+      "fileID": "832575517",
+      "name": "Global Volume",
+      "components": [
+        "UNRESOLVED 172515602e62fb746b5d573b38a5fe58",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1053815578",
+      "name": "EnemyLeftTower",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Buildings/Tower.cs"
+      ]
+    },
+    {
+      "fileID": "1085465133",
+      "name": "River",
+      "components": [
+        "Unity classID 65",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1144579954",
+      "name": "RightLane",
+      "components": [
+        "Unity classID 65",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1381031824",
+      "name": "LeftBridge",
+      "components": [
+        "Unity classID 65",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1436976597",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1508753537",
+      "name": "LeftLane",
+      "components": [
+        "Unity classID 65",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1704336125",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1724742811",
+      "name": "EnemyRightTower",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Buildings/Tower.cs"
+      ]
+    },
+    {
+      "fileID": "1911273974",
+      "name": "PlayerLeftTower",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Buildings/Tower.cs"
+      ]
+    },
+    {
+      "fileID": "1947726507",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1977335414",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "2005239169",
+      "name": "PlayerWarrior",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Units/UnitMovement.cs",
+        "Assets/Scripts/Units/UnitCombat.cs"
+      ]
+    },
+    {
+      "fileID": "2100479509",
+      "name": "EnemyFortress",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Buildings/Tower.cs"
+      ]
+    }
+  ],
+  "Assets/ArcaneTowers/Scenes/BattleArena_Auto.unity": [
+    {
+      "fileID": "46614494",
+      "name": "Crystal",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 135",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "66036641",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "77887482",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "89070876",
+      "name": "ArcaneGameManager",
+      "components": [
+        "Assets/ArcaneTowers/Scripts/Runtime/ArcaneGame.cs",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "108872738",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "254584720",
+      "name": "TowerBody",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "305436172",
+      "name": "TowerBody",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "370051852",
+      "name": "RightBridge",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "390576134",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "458318664",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "509481087",
+      "name": "PlayerFortress",
+      "components": [
+        "Unity classID 114",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "533663525",
+      "name": "RightLane",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "707532902",
+      "name": "TowerBody",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "719504159",
+      "name": "EnemyFortress",
+      "components": [
+        "Unity classID 114",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "817254063",
+      "name": "EnemyRightTower",
+      "components": [
+        "Unity classID 114",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "845229586",
+      "name": "PlayerLeftTower",
+      "components": [
+        "Unity classID 114",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "873216266",
+      "name": "TowerBody",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1010180505",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1075079996",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1130210824",
+      "name": "LeftBridge",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1145499700",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1165743846",
+      "name": "EnemyLeftTower",
+      "components": [
+        "Unity classID 114",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1312770979",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1372884713",
+      "name": "Main Camera",
+      "components": [
+        "Unity classID 20",
+        "Unity classID 81",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1375656019",
+      "name": "Crystal",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 135",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1385074537",
+      "name": "TowerBody",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1414589485",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1483245573",
+      "name": "LeftLane",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1498810951",
+      "name": "River",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1503492305",
+      "name": "Crystal",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 135",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1521682079",
+      "name": "ArcaneAudio",
+      "components": [
+        "Unity classID 114",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1529252461",
+      "name": "TowerBody",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1648346566",
+      "name": "PlayerRightTower",
+      "components": [
+        "Unity classID 114",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1671151432",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1713852479",
+      "name": "Crystal",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 135",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1740227265",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1745343995",
+      "name": "Crystal",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 135",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1788390976",
+      "name": "Directional Light",
+      "components": [
+        "Unity classID 108",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1794595462",
+      "name": "ArenaGround",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1864566404",
+      "name": "Crystal",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 135",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "2047847341",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "2064164221",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    }
+  ],
+  "Assets/ArcaneTowers/Scenes/BattleArena_Sakura.unity": [
+    {
+      "fileID": "8119861",
+      "name": "SakuraTree",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "40977439",
+      "name": "SakuraTree",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "46614494",
+      "name": "Crystal",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 135",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "66036641",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "77887482",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "89070876",
+      "name": "ArcaneGameManager",
+      "components": [
+        "Assets/ArcaneTowers/Scripts/Runtime/ArcaneGame.cs",
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraGraphics/Runtime/SakuraUnitsVisualController.cs",
+        "Assets/ArcaneTowers/SakuraCombatV2/Runtime/SakuraCombatV2.cs"
+      ]
+    },
+    {
+      "fileID": "93412866",
+      "name": "Lantern",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "108872738",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "154270977",
+      "name": "SakuraPagodaArt",
+      "components": [
+        "Unity classID 212",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "179366097",
+      "name": "SakuraPagodaArt",
+      "components": [
+        "Unity classID 212",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "239876362",
+      "name": "Lantern",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "240743491",
+      "name": "Torii_Player",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "254584720",
+      "name": "TowerBody",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "305436172",
+      "name": "TowerBody",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "358680476",
+      "name": "Koi_3",
+      "components": [
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraArt/Scripts/Runtime/KoiDrift.cs",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "370051852",
+      "name": "RightBridge",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "379762385",
+      "name": "SakuraTree",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "390576134",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "447356795",
+      "name": "SakuraPagodaArt",
+      "components": [
+        "Unity classID 212",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "458318664",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "483904362",
+      "name": "Koi_4",
+      "components": [
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraArt/Scripts/Runtime/KoiDrift.cs",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "484002202",
+      "name": "Koi_1",
+      "components": [
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraArt/Scripts/Runtime/KoiDrift.cs",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "485830874",
+      "name": "SakuraPagodaArt",
+      "components": [
+        "Unity classID 212",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "509481087",
+      "name": "PlayerFortress",
+      "components": [
+        "Assets/ArcaneTowers/Scripts/Runtime/ArcaneTower.cs",
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraPagodas/Runtime/SakuraPagodaAppearance.cs"
+      ]
+    },
+    {
+      "fileID": "533663525",
+      "name": "RightLane",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "599257173",
+      "name": "Torii_Enemy",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "619806462",
+      "name": "SakuraSeamlessWorld2026_Backdrop",
+      "components": [
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraSeamlessWorld2026/Runtime/SakuraSeamlessWorld2026.cs",
+        "Unity classID 23",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "707532902",
+      "name": "TowerBody",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "711577212",
+      "name": "SakuraTree",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "719504159",
+      "name": "EnemyFortress",
+      "components": [
+        "Assets/ArcaneTowers/Scripts/Runtime/ArcaneTower.cs",
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraPagodas/Runtime/SakuraPagodaAppearance.cs"
+      ]
+    },
+    {
+      "fileID": "817254063",
+      "name": "EnemyRightTower",
+      "components": [
+        "Assets/ArcaneTowers/Scripts/Runtime/ArcaneTower.cs",
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraPagodas/Runtime/SakuraPagodaAppearance.cs"
+      ]
+    },
+    {
+      "fileID": "845229586",
+      "name": "PlayerLeftTower",
+      "components": [
+        "Assets/ArcaneTowers/Scripts/Runtime/ArcaneTower.cs",
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraPagodas/Runtime/SakuraPagodaAppearance.cs"
+      ]
+    },
+    {
+      "fileID": "873216266",
+      "name": "TowerBody",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "919280600",
+      "name": "SakuraDecorations_Auto",
+      "components": [
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "964949105",
+      "name": "SakuraTree",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "1010180505",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1051402723",
+      "name": "Koi_5",
+      "components": [
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraArt/Scripts/Runtime/KoiDrift.cs",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "1056398832",
+      "name": "Koi_0",
+      "components": [
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraArt/Scripts/Runtime/KoiDrift.cs",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "1075079996",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1076871464",
+      "name": "Lantern",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "1119543213",
+      "name": "SakuraTree",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "1130210824",
+      "name": "LeftBridge",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1135909382",
+      "name": "Sakura2026_Outside_Arena",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1145499700",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1165743846",
+      "name": "EnemyLeftTower",
+      "components": [
+        "Assets/ArcaneTowers/Scripts/Runtime/ArcaneTower.cs",
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraPagodas/Runtime/SakuraPagodaAppearance.cs"
+      ]
+    },
+    {
+      "fileID": "1312770979",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1372884713",
+      "name": "Main Camera",
+      "components": [
+        "Unity classID 20",
+        "Unity classID 81",
+        "Unity classID 4",
+        "UNRESOLVED a79441f348de89743a2939f4d699eac1"
+      ]
+    },
+    {
+      "fileID": "1375656019",
+      "name": "Crystal",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 135",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1385074537",
+      "name": "TowerBody",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1414589485",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1423624798",
+      "name": "SakuraTree",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "1458049999",
+      "name": "SakuraTree",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "1478125963",
+      "name": "Lantern",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "1483245573",
+      "name": "LeftLane",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1493575587",
+      "name": "SakuraTree",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "1498810951",
+      "name": "River",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1503492305",
+      "name": "Crystal",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 135",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1521682079",
+      "name": "ArcaneAudio",
+      "components": [
+        "Unity classID 114",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1529252461",
+      "name": "TowerBody",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1543940005",
+      "name": "Lantern",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "1648346566",
+      "name": "PlayerRightTower",
+      "components": [
+        "Assets/ArcaneTowers/Scripts/Runtime/ArcaneTower.cs",
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraPagodas/Runtime/SakuraPagodaAppearance.cs"
+      ]
+    },
+    {
+      "fileID": "1668244701",
+      "name": "SakuraPagodaArt",
+      "components": [
+        "Unity classID 212",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1671151432",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 136",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1713852479",
+      "name": "Crystal",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 135",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1730059497",
+      "name": "Lantern",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "1740227265",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1745343995",
+      "name": "Crystal",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 135",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1788390976",
+      "name": "Directional Light",
+      "components": [
+        "Unity classID 108",
+        "Unity classID 4",
+        "UNRESOLVED 474bcb49853aa07438625e644c072ee6"
+      ]
+    },
+    {
+      "fileID": "1794595462",
+      "name": "ArenaGround",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1864566404",
+      "name": "Crystal",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 23",
+        "Unity classID 135",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1868207663",
+      "name": "SakuraArenaRebuild2026_State",
+      "components": [
+        "Assets/ArcaneTowers/SakuraArenaRebuild2026/Runtime/SakuraArenaRebuildState2026.cs",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1918672072",
+      "name": "SakuraTree",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "2047847341",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "2064164221",
+      "name": "BridgeRail",
+      "components": [
+        "Unity classID 23",
+        "Unity classID 65",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "2073742131",
+      "name": "Koi_2",
+      "components": [
+        "Unity classID 4",
+        "Assets/ArcaneTowers/SakuraArt/Scripts/Runtime/KoiDrift.cs",
+        "Unity classID 212"
+      ]
+    },
+    {
+      "fileID": "2145442704",
+      "name": "SakuraPagodaArt",
+      "components": [
+        "Unity classID 212",
+        "Unity classID 4"
+      ]
+    }
+  ],
+  "Assets/Scenes/BattleArena.unity": [
+    {
+      "fileID": "46578857",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "83865498",
+      "name": "PlayerFortress",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Buildings/Tower.cs"
+      ]
+    },
+    {
+      "fileID": "165360542",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "203079216",
+      "name": "ArenaGround",
+      "components": [
+        "Unity classID 65",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "311265884",
+      "name": "RightBridge",
+      "components": [
+        "Unity classID 65",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "330585543",
+      "name": "Main Camera",
+      "components": [
+        "Unity classID 81",
+        "Unity classID 20",
+        "Unity classID 4",
+        "UNRESOLVED a79441f348de89743a2939f4d699eac1"
+      ]
+    },
+    {
+      "fileID": "410087039",
+      "name": "Directional Light",
+      "components": [
+        "Unity classID 108",
+        "Unity classID 4",
+        "UNRESOLVED 474bcb49853aa07438625e644c072ee6"
+      ]
+    },
+    {
+      "fileID": "604004982",
+      "name": "PlayerRightTower",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Buildings/Tower.cs"
+      ]
+    },
+    {
+      "fileID": "832575517",
+      "name": "Global Volume",
+      "components": [
+        "UNRESOLVED 172515602e62fb746b5d573b38a5fe58",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1053815578",
+      "name": "EnemyLeftTower",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Buildings/Tower.cs"
+      ]
+    },
+    {
+      "fileID": "1085465133",
+      "name": "River",
+      "components": [
+        "Unity classID 65",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1144579954",
+      "name": "RightLane",
+      "components": [
+        "Unity classID 65",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1381031824",
+      "name": "LeftBridge",
+      "components": [
+        "Unity classID 65",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1436976597",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1508753537",
+      "name": "LeftLane",
+      "components": [
+        "Unity classID 65",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4"
+      ]
+    },
+    {
+      "fileID": "1704336125",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1724742811",
+      "name": "EnemyRightTower",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Buildings/Tower.cs"
+      ]
+    },
+    {
+      "fileID": "1911273974",
+      "name": "PlayerLeftTower",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Buildings/Tower.cs"
+      ]
+    },
+    {
+      "fileID": "1947726507",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "1977335414",
+      "name": "TowerTop",
+      "components": [
+        "Unity classID 4",
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33"
+      ]
+    },
+    {
+      "fileID": "2005239169",
+      "name": "PlayerWarrior",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Units/UnitMovement.cs"
+      ]
+    },
+    {
+      "fileID": "2100479509",
+      "name": "EnemyFortress",
+      "components": [
+        "Unity classID 136",
+        "Unity classID 23",
+        "Unity classID 33",
+        "Unity classID 4",
+        "Assets/Scripts/Buildings/Tower.cs"
+      ]
+    }
+  ],
+  "Assets/Scenes/SampleScene.unity": [
+    {
+      "fileID": "330585543",
+      "name": "Main Camera",
+      "components": [
+        "Unity classID 81",
+        "Unity classID 20",
+        "Unity classID 4",
+        "UNRESOLVED a79441f348de89743a2939f4d699eac1"
+      ]
+    },
+    {
+      "fileID": "410087039",
+      "name": "Directional Light",
+      "components": [
+        "Unity classID 108",
+        "Unity classID 4",
+        "UNRESOLVED 474bcb49853aa07438625e644c072ee6"
+      ]
+    },
+    {
+      "fileID": "832575517",
+      "name": "Global Volume",
+      "components": [
+        "UNRESOLVED 172515602e62fb746b5d573b38a5fe58",
+        "Unity classID 4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Arcane Towers — виправлення подвійного декору (Sakura Arena Unify 2026)
+
+1. Зупини Play і закрий Unity.
+2. З архіву скопіюй тільки папку SakuraArenaUnify2026 у:
+   D:\UnityProjects\Assets\ArcaneTowers\
+3. Відкрий Unity і сцену BattleArena_Sakura.
+4. У верхньому меню натисни:
+   Arcane Towers → Arena Cleanup → 01 Remove Duplicate Decorations
+5. Ctrl+S → Play → Грати.
+
+Відкат (якщо не сподобається):
+Зупини Play → Arcane Towers → Arena Cleanup → 02 Restore Original Decorations → Ctrl+S.
+
+Не змінює Main Camera, Unity scene materials, ArenaGround, River, LeftLane,
+RightLane, LeftBridge, RightBridge, ArcaneGame, юнітів, башти та інтерфейс.
+Вимикає лише декоративні SakuraTree/Lantern усередині SakuraDecorations_Auto,
+а також старі активні фонові накладки Sakura2026_Outside_Arena/PP2026_FinalTerrain.
+
+Пакет перевірено статично, але не запускався у Unity Editor.
