@@ -1,0 +1,21 @@
+PASS Final scene ArcaneGame initialized
+PASS Six valid tower references
+PASS Main menu pauses game before Play
+PASS Japanese music imported
+PASS Four user battle sounds imported
+PASS Play action completes countdown and enables battle
+PASS Deploy card Warrior
+PASS Deploy card Archer
+PASS Deploy card Golem
+PASS Deploy card Drone
+PASS Four original unit types spawned
+PASS Fireball damages enemy
+PASS Heal restores ally HP
+PASS Units move toward lane targets
+PASS Target selection and melee damage
+PASS Timer advances; energy in range
+PASS AI plays an affordable card
+PASS Enemy fortress destruction => victory
+PASS Player fortress destruction => defeat
+PASS Equal towers at timeout => draw
+PASS Restart restores playable state

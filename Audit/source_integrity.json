@@ -1,0 +1,11 @@
+{
+  "original_files_before": 839,
+  "original_files_retained": 836,
+  "removed": [
+    "Assembly-CSharp-Editor.csproj",
+    "Assembly-CSharp.csproj",
+    "UnityProjects.slnx"
+  ],
+  "modified_original_files": [],
+  "unchanged_original_files": 836
+}
