@@ -1,0 +1,218 @@
+[
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Environment_Reference.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Environment_Reference.png.meta",
+    "guid": "5ab701883288cde43841d0f08b16a542",
+    "sha256": "a42d7c9000d2a1d2ccfd2ca1384e7acb95463898af92eae4b2533ec85fd97fec",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/UI_Reference.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/UI_Reference.png.meta",
+    "guid": "9e87ce17ebf1ea847a1b01db8df66d90",
+    "sha256": "37631163ee978fadac6906c965ea1470dce31dc489d9d78c60e19c0883561778",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Units_Reference.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Units_Reference.png.meta",
+    "guid": "2249267d50ebb3943a98363b2dc2140b",
+    "sha256": "17570c2d9a0127eb244b2914ebad308204841d999e9c1002a31130fc046c9d34",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/VFX_Reference.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/VFX_Reference.png.meta",
+    "guid": "498b3a991acffa64aa4fbf0be209f16f",
+    "sha256": "edb08b9c57228b00a5d95e1b2d9f67e119f5b8c2cb8a4a06261ae06356afa8aa",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Fireburst.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Fireburst.png.meta",
+    "guid": "89ad3794740226843819202538ae6f50",
+    "sha256": "5926eb704ba4bc8ae429fd2842533d98aa6481e879f00be2c4ff4db7f58a2a32",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Healing.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Healing.png.meta",
+    "guid": "459a42f52455ef048858af22991764ff",
+    "sha256": "d85bc4ea3f4844e4aca21e1105af50e1886d08b0314399b9e067b06b19d70441",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/MagicShot.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/MagicShot.png.meta",
+    "guid": "19c5cdc43eb228f429e92c04ed72a679",
+    "sha256": "8067d18f35a17702c04ad117104784feee398d29351d57f6e48e0cd9dbde94b3",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Petals.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Petals.png.meta",
+    "guid": "10e4f07704cd4a14cadd7772f9e54b57",
+    "sha256": "b9cf26b01ef487ace726b79e2b9c94b152c99c76818c174fdc1bb24089d1cb67",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Slash.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Slash.png.meta",
+    "guid": "50e41649ca933a4428fba8bb00c3009a",
+    "sha256": "4a35c2361e017c5674e45f7bf618df48916cc9c7d49590a335879ea5edecb934",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Spawn.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Spawn.png.meta",
+    "guid": "0de82f85faf08d0448f279a82608db7e",
+    "sha256": "6d8e40b9ad586a031787ace9ba86b114158c347d2125c876aed7d119e36e8dbf",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png.meta",
+    "guid": "a1b740cf6c89d4b42acaf26d083b34ce",
+    "sha256": "28944257d6aacee6de38730722a74fa947d8f279798a238ba666709874934bc8",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Superseded archer art; loader updated to canonical latest Ally/Enemy"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png.meta",
+    "guid": "014e9a7aec717624395a5143777f0359",
+    "sha256": "a071cbdaa471d11ed4a7c2d123cc3cfacec2f62e3305bc5eac91cd04a1336f87",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Superseded archer art; loader updated to canonical latest Ally/Enemy"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneBlue.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneBlue.png.meta",
+    "guid": "87ecc83023ac5fd4d9ca1a4b3c67a03d",
+    "sha256": "626927f97e73d20148ab91964a4e5e8516223bbc746220b30b12fb761a275e35",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneRed.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneRed.png.meta",
+    "guid": "0aa1e86e5ffffff448b9f0662ab40d53",
+    "sha256": "753faff36fbf332e6b467449d823ef2074eced1713abdff049b8168bf72288f4",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/GolemBlue.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/GolemBlue.png.meta",
+    "guid": "54b2790f9fc00da449cda24b8572574c",
+    "sha256": "0111931c30743f75c1e974b1c04043b7b348aa6f1bb75e2588dea984e54844b1",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/GolemRed.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/GolemRed.png.meta",
+    "guid": "44f5f38574782ce419cc8d4914d11849",
+    "sha256": "42be274172bc99b46d6c80c7c90e7044f8d5bf0078290654ad54c79b7ff0a8d8",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/WarriorBlue.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/WarriorBlue.png.meta",
+    "guid": "dd6d0df7dc3016a4086390f5fc7a7e67",
+    "sha256": "34e17500ee2d97f41a26abc1686c01456aae17fca3b8028c066e7f2b1411c652",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/WarriorRed.png",
+    "meta": "Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/WarriorRed.png.meta",
+    "guid": "5af41402c2d79a147b4eee558f41fc26",
+    "sha256": "7df437c156379b53f148e271d7cde5bc0a80dd74ea0c86a92ef2143d1bd081a9",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Identical nested copy; retain canonical Assets/ArcaneTowers variant"
+  },
+  {
+    "path": "Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png.png",
+    "meta": "Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png.png.meta",
+    "guid": "c62dff6823d6fba4da09417efefb05a2",
+    "sha256": "28944257d6aacee6de38730722a74fa947d8f279798a238ba666709874934bc8",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Superseded archer art; loader updated to canonical latest Ally/Enemy"
+  },
+  {
+    "path": "Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png.png",
+    "meta": "Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png.png.meta",
+    "guid": "a3227ac2aebec3e45ad8c99755e6dbaa",
+    "sha256": "a071cbdaa471d11ed4a7c2d123cc3cfacec2f62e3305bc5eac91cd04a1336f87",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Superseded archer art; loader updated to canonical latest Ally/Enemy"
+  },
+  {
+    "path": "Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png",
+    "meta": "Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png.meta",
+    "guid": "85d334dd35246e549b217696b71ac0d1",
+    "sha256": "34086fa3ed6097284225072fd03fe4475326e76c018da303c4020aef69ca5308",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Superseded archer art; loader updated to canonical latest Ally/Enemy"
+  },
+  {
+    "path": "Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png",
+    "meta": "Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png.meta",
+    "guid": "dc4e1223042c2ac4996288243ca8cc2b",
+    "sha256": "4ae4ac734de29aa18ff0ffa17848bc19fe37422ceb21c7d26ac5015a5d243577",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Superseded archer art; loader updated to canonical latest Ally/Enemy"
+  },
+  {
+    "path": "Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherFullBlue.png",
+    "meta": "Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherFullBlue.png.meta",
+    "guid": "69b2efccf46c494498300a9e611a9f50",
+    "sha256": "ce9bd15bd03432da67cae9e32d20f48a8af5d20301d03debc3655e3c6c3a0667",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Superseded archer art; loader updated to canonical latest Ally/Enemy"
+  },
+  {
+    "path": "Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherFullRed.png",
+    "meta": "Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherFullRed.png.meta",
+    "guid": "53f0beab9bcd3584b8e0f78acdf1a2d9",
+    "sha256": "404f0f9c32163a6bc71cb005169d28f1b51d052196bfdc3072976c4f67f98fbe",
+    "guid_references": [],
+    "category": "D",
+    "reason": "Superseded archer art; loader updated to canonical latest Ally/Enemy"
+  }
+]
