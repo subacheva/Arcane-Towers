@@ -17,7 +17,7 @@
 | Assets/Settings, Materials | Рендеринг URP, build profile, матеріали |
 | Assets/Scenes, Assets/_Recovery | Додаткові та відновлені сцени, не видалялися |
 | Assets/Scripts | Ранні скрипти UnitMovement / UnitCombat / Tower; збережено |
-| Assets/Assets | Вкладені ресурси й Editor-інсталятор; не видалено лише через незвичний шлях |
+| Assets/Assets | Порожні залишкові папки та meta; дублікати видалені, Editor-інсталятор перенесений у SakuraGraphics/Editor |
 | Assets/TutorialInfo | Readme ScriptableObject та Editor-обробник шаблону; збережено |
 | Packages | manifest і lock залежностей |
 | ProjectSettings | Версія Unity, сцени запуску, фізика, графіка, input та інші налаштування |

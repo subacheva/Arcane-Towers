@@ -99,14 +99,6 @@ Assets/ArcaneTowers/Scripts/Editor.meta
 Assets/ArcaneTowers/Scripts/Runtime.meta
 Assets/ArcaneTowers/Scripts.meta
 Assets/ArcaneTowers.meta
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Environment_Reference.png
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Environment_Reference.png.meta
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/UI_Reference.png
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/UI_Reference.png.meta
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Units_Reference.png
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Units_Reference.png.meta
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/VFX_Reference.png
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/VFX_Reference.png.meta
 Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets.meta
 Assets/Assets/ArcaneTowers/SakuraGraphics/Editor.meta
 Assets/Assets/ArcaneTowers/SakuraGraphics/Resources.meta

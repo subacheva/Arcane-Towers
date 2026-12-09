@@ -12,6 +12,8 @@ PASS Four original unit types spawned
 PASS Fireball damages enemy
 PASS Heal restores ally HP
 PASS Units move toward lane targets
+PASS Latest archer art and animation for Player
+PASS Latest archer art and animation for Enemy
 PASS Target selection and melee damage
 PASS Timer advances; energy in range
 PASS AI plays an affordable card

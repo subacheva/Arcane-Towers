@@ -1,10 +1,6 @@
-# Unity validation — 2026-12-09
+# Unity validation — latest variants, 2026-12-09
 
-Unity 6000.6.5f1; batchmode, nographics. Final validation process exit code: 0.
-
-Edit Mode integration: 113 PASS, 0 FAIL; all six scenes opened, Missing Scripts=0. Serialized component references were checked.
-
-Play Mode integration: 21 PASS, 0 FAIL.
+Unity 6000.6.5f1, batchmode/nographics, exit code 0. Edit Mode: 113 PASS, 0 FAIL; усі 6 сцен відкрито, Missing Scripts на GameObject=0. Play Mode: 23 PASS, 0 FAIL.
 
 - PASS Final scene ArcaneGame initialized
 - PASS Six valid tower references
@@ -20,6 +16,8 @@ Play Mode integration: 21 PASS, 0 FAIL.
 - PASS Fireball damages enemy
 - PASS Heal restores ally HP
 - PASS Units move toward lane targets
+- PASS Latest archer art and animation for Player
+- PASS Latest archer art and animation for Enemy
 - PASS Target selection and melee damage
 - PASS Timer advances; energy in range
 - PASS AI plays an affordable card
@@ -28,8 +26,6 @@ Play Mode integration: 21 PASS, 0 FAIL.
 - PASS Equal towers at timeout => draw
 - PASS Restart restores playable state
 
-No original NUnit test assemblies or fixtures were found in Assets. These are custom Editor / Play Mode integration checks, not NUnit results.
+Початкових NUnit fixtures у Assets не знайдено; це інтеграційні перевірки у справжньому Editor / Play Mode. Зокрема перевірено, що видимі спрайти обох лучниць мають текстури саме канонічних Ally.png/Enemy.png та компонент SakuraUnitMotion.
 
-The first import compiled original sources/packages successfully; the first added validator used a removed API and was corrected to EntityId before the successful run. Existing CS0618 warnings remain. The final run contained no C# errors, NullReferenceException, MissingReferenceException or failed integration checks. Service licensing 404 messages and missing native extensions for WindowsStandalone/WebGL appear in the log. No standalone player build was attempted.
-
-11 unresolved asset GUID references remain (four VolumeProfile scripts and seven probe-volume resources), all present before cleanup. See unresolved_guids_unity.txt. No graphics settings were rewritten. Headless tests cannot establish visual quality, audible playback, mouse hitboxes, animation appearance, a full four-minute match, or player-build behavior.
+У логу Audit_Unity_LatestVariants.log немає error CS, NullReferenceException, MissingReferenceException або FAIL; є попередження застарілих API та службові повідомлення Unity. Зберігаються 11 початкових unresolved GUID у графічних налаштуваннях. Візуальну якість, звучання та standalone build headless-перевірка не підтверджує. Локальні повні логи не включаються до Git.

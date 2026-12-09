@@ -37,6 +37,7 @@ public static class ArcaneAuditValidation
     }
     public static void Run()
     {
+        results.Clear(); errors = 0; frame = 0; prepared = false;
         Directory.CreateDirectory("Audit");
         try
         {
@@ -120,6 +121,8 @@ public static class ArcaneAuditValidation
                 moving = g.units[0]; initial = moving.transform.position;
                 var enemy = new GameObject("AuditEnemy").AddComponent<ArcaneUnit>();
                 enemy.transform.position = new Vector3(5,0,5); enemy.Setup(ArcaneTeam.Enemy, ArcaneCard.Golem); g.units.Add(enemy);
+                var enemyArcher = new GameObject("AuditEnemyArcher").AddComponent<ArcaneUnit>();
+                enemyArcher.transform.position = new Vector3(5,0,10); enemyArcher.Setup(ArcaneTeam.Enemy, ArcaneCard.Archer); g.units.Add(enemyArcher);
                 float hp = enemy.health;
                 g.playerEnergy = 10;
                 Check((bool)Call(g,"PlayCard",ArcaneTeam.Player,ArcaneCard.Fireball,enemy.transform.position) && enemy.health < hp, "Fireball damages enemy");
@@ -131,6 +134,14 @@ public static class ArcaneAuditValidation
             if (prepared && Time.timeSinceLevelLoad > 4)
             {
                 Check(moving != null && Vector3.Distance(initial,moving.transform.position) > .1f,"Units move toward lane targets");
+                foreach (ArcaneTeam team in new[]{ArcaneTeam.Player,ArcaneTeam.Enemy})
+                {
+                    var archer = g.units.FirstOrDefault(u=>u && u.card==ArcaneCard.Archer && u.team==team);
+                    var art = archer ? archer.transform.Find("SakuraUnitArt") : null;
+                    var sr = art ? art.GetComponent<SpriteRenderer>() : null;
+                    var expected = Resources.Load<Texture2D>("SakuraArcherLegs_Auto/"+(team==ArcaneTeam.Player?"Ally":"Enemy"));
+                    Check(sr && sr.sprite && sr.sprite.texture==expected && art.GetComponent<SakuraUnitMotion>()!=null,"Latest archer art and animation for "+team);
+                }
                 Check(target == null || target.health < target.maxHealth,"Target selection and melee damage");
                 Check(g.timeRemaining < 240 && g.playerEnergy >= 0 && g.playerEnergy <= 10,"Timer advances; energy in range");
                 int before = g.units.Count(u=>u && u.team==ArcaneTeam.Enemy);g.enemyEnergy=10;Call(g,"TakeAiTurn");

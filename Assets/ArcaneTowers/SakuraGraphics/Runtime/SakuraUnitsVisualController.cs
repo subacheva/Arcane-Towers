@@ -17,13 +17,13 @@ public class SakuraUnitsVisualController : MonoBehaviour
         foreach (ArcaneUnit unit in FindObjectsByType<ArcaneUnit>(FindObjectsInactive.Exclude))
         {
             if (unit == null || !unit.Alive || !unit.gameObject.activeInHierarchy) continue;
+            // The final archer add-on owns both team variants and its motion component.
+            if (unit.card == ArcaneCard.Archer) continue;
             string variant = unit.card.ToString() + (unit.team == ArcaneTeam.Player ? "Blue" : "Red");
-            string path = unit.card == ArcaneCard.Archer ? "SakuraUnits/ArcherFull" +
-                (unit.team == ArcaneTeam.Player ? "Blue" : "Red") : "SakuraUnits/" + variant;
+            string path = "SakuraUnits/" + variant;
             if (!cache.TryGetValue(path, out Sprite sprite))
             {
                 sprite = Resources.Load<Sprite>(path);
-                if (sprite == null && unit.card == ArcaneCard.Archer) sprite = Resources.Load<Sprite>("SakuraUnits/" + variant);
                 cache[path] = sprite;
             }
             if (sprite == null) continue;

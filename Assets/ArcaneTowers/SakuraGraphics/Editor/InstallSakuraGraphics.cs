@@ -21,7 +21,17 @@ public static class InstallSakuraGraphics
             EditorUtility.DisplayDialog("Sakura Graphics", "ArcaneGame not found in the open scene. Nothing changed.", "OK");
             return;
         }
-        string[] names = {"Warrior", "Archer", "Golem", "Drone"};
+        // Archers use the final full-body Ally/Enemy artwork, never legacy sprites.
+        foreach (string side in new[] { "Ally", "Enemy" })
+        {
+            string archerPath = "Assets/ArcaneTowers/SakuraArcherLegs_Auto/Resources/SakuraArcherLegs_Auto/" + side + ".png";
+            if (AssetImporter.GetAtPath(archerPath) == null)
+            {
+                EditorUtility.DisplayDialog("Sakura Graphics", "Missing final archer PNG: " + archerPath + ". No scene changes.", "OK");
+                return;
+            }
+        }
+        string[] names = {"Warrior", "Golem", "Drone"};
         foreach (string n in names)
         foreach (string team in new [] {"Blue", "Red"})
         {

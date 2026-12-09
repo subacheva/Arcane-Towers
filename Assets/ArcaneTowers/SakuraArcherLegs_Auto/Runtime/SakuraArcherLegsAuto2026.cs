@@ -94,6 +94,7 @@ public sealed class SakuraArcherLegsAuto2026 : MonoBehaviour
         }
         SpriteRenderer sr = art.GetComponent<SpriteRenderer>();
         if (sr == null) sr = art.gameObject.AddComponent<SpriteRenderer>();
+        if (art.GetComponent<SakuraUnitMotion>() == null) art.gameObject.AddComponent<SakuraUnitMotion>();
         foreach (MeshRenderer renderer in unit.GetComponentsInChildren<MeshRenderer>(true))
             if (renderer != null && renderer.gameObject.name == "Visual") renderer.enabled = false;
         return sr;

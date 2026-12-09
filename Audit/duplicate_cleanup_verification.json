@@ -1,0 +1,12 @@
+{
+  "resource_key_collisions": {},
+  "canonical_archer_art_unchanged_sha256": {
+    "Assets/ArcaneTowers/SakuraArcherLegs_Auto/Resources/SakuraArcherLegs_Auto/Ally.png": "d514f58f4459d8949321815ee34169347cd06d108a6dde98d49ea0a6dae32cf5",
+    "Assets/ArcaneTowers/SakuraArcherLegs_Auto/Resources/SakuraArcherLegs_Auto/Enemy.png": "e2aebc3f10adbd5d318393676113b33a2e1d361db0d472ac8b4d1fd08fcd6d0d"
+  },
+  "removed_images": 24,
+  "removed_matching_meta": 24,
+  "total_removed_this_pass": 48,
+  "pre_cleanup_commit": "fb39f2d",
+  "unity_exit_code": 0
+}

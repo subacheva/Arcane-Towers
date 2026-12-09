@@ -17,29 +17,29 @@
 
 | Файл | Категорія | Причина | Дія |
 |---|---|---|---|
-| Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Environment_Reference.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/UI_Reference.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Units_Reference.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/VFX_Reference.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Fireburst.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Healing.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/MagicShot.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Petals.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Slash.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Spawn.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneBlue.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneRed.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/GolemBlue.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/GolemRed.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/WarriorBlue.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/WarriorRed.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалити після backup commit |
-| Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалити після backup commit |
-| Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалити після backup commit |
-| Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалити після backup commit |
-| Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалити після backup commit |
-| Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherFullBlue.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалити після backup commit |
-| Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherFullRed.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалити після backup commit |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Environment_Reference.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/UI_Reference.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Units_Reference.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/VFX_Reference.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Fireburst.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Healing.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/MagicShot.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Petals.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Slash.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Spawn.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneBlue.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneRed.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/GolemBlue.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/GolemRed.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/WarriorBlue.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/WarriorRed.png (+ .meta) | D | Identical nested copy; retain canonical Assets/ArcaneTowers variant | Видалено після fb39f2d |
+| Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалено після fb39f2d |
+| Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалено після fb39f2d |
+| Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалено після fb39f2d |
+| Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалено після fb39f2d |
+| Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherFullBlue.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалено після fb39f2d |
+| Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherFullRed.png (+ .meta) | D | Superseded archer art; loader updated to canonical latest Ally/Enemy | Видалено після fb39f2d |
 
-Перевірки та підсумкові кількості буде доповнено після Unity.
+Unity 6000.6.5f1: exit 0, Edit Mode 113 PASS / 0 FAIL; Play Mode 23 PASS / 0 FAIL. Обидві команди використовують останні Ally/Enemy та мають анімаційний компонент. 0 конфліктів Resources. Видалено 48 файлів; точний список — removed_duplicate_files.txt. Порожні старі папки та їх meta залишені: Windows відмовила у видаленні першої порожньої папки. Їхніх ресурсів-копій більше немає.

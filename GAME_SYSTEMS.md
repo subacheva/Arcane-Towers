@@ -21,3 +21,7 @@ Fireball завдає 380 шкоди юнітам і 230 баштам у рад�
 SakuraUnitsVisualController, SakuraSpellVisuals, SakuraMotionDirector2026, SakuraArcherLegsAuto2026 та інші наявні шари використовують Resources.Load зі складеними шляхами; кадрові анімації не обов’язково мають AnimatorController. SakuraAudioDirector2026 автоматично додає AudioSource, завантажує WAV та LoadAll UserMusic / UserSFX. Японський трек `tunetank-japan-asia-music-349859.mp3` і чотири користувацькі бойові MP3 присутні. Reflection застосовується також SakuraCombatV2 та фінальним QA. Editor-інсталятори можуть змінювати сцени: під час аудиту їх не запускали.
 
 Статичний опис підтверджує реалізацію в коді. Фактично виконані перевірки та обмеження наведено окремо у FINAL_AUDIT_REPORT.md.
+
+## Єдині актуальні версії персонажів
+
+Після уточнення користувача старі спрайти ArcherBlue/Red, ArcherFullBlue/Red та .png.png видалено. SakuraArcherLegsAuto2026 є єдиним власником вигляду лучниці: Ally/Enemy — один дизайн для двох команд, він також додає SakuraUnitMotion. Загальний SakuraUnitsVisualController пропускає лучницю; для інших юнітів залишено одну канонічну пару Blue/Red і всі потрібні кадри ходьби. UI-картки, анімаційні кадри та різні активні ефекти збережено за функцією.

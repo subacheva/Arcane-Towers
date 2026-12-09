@@ -263,6 +263,8 @@ Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Units_Reference.png.meta,.meta,E,Д
 Assets/ArcaneTowers/SakuraGraphics/ArtSheets/VFX_Reference.png,.png,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
 Assets/ArcaneTowers/SakuraGraphics/ArtSheets/VFX_Reference.png.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
 Assets/ArcaneTowers/SakuraGraphics/ArtSheets.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
+Assets/ArcaneTowers/SakuraGraphics/Editor/InstallSakuraGraphics.cs,.cs,C,Editor installer,Moved from nested copy; canonical current archer art,Keep
+Assets/ArcaneTowers/SakuraGraphics/Editor/InstallSakuraGraphics.cs.meta,.meta,C,Editor installer,Moved from nested copy; canonical current archer art,Keep
 Assets/ArcaneTowers/SakuraGraphics/Editor.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
 Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Fireburst.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
 Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Fireburst.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
@@ -277,18 +279,6 @@ Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Slash.png.meta,.meta,
 Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Spawn.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
 Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Spawn.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
 Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherFullBlue.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherFullBlue.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherFullRed.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherFullRed.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
 Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneBlue.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
 Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneBlue.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
 Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneRed.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
@@ -677,47 +667,9 @@ Assets/ArcaneTowers/Scripts/Runtime/ArcaneTower.cs.meta,.meta,B,Assets/ArcaneTow
 Assets/ArcaneTowers/Scripts/Runtime.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
 Assets/ArcaneTowers/Scripts.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
 Assets/ArcaneTowers.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Environment_Reference.png,.png,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Environment_Reference.png.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/UI_Reference.png,.png,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/UI_Reference.png.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Units_Reference.png,.png,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/Units_Reference.png.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/VFX_Reference.png,.png,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets/VFX_Reference.png.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
 Assets/Assets/ArcaneTowers/SakuraGraphics/ArtSheets.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Editor/InstallSakuraGraphics.cs,.cs,C,Див. обґрунтування,"Інструменти Editor, документація або резервна історія для підтримки",Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Editor/InstallSakuraGraphics.cs.meta,.meta,C,Див. обґрунтування,"Інструменти Editor, документація або резервна історія для підтримки",Зберегти
 Assets/Assets/ArcaneTowers/SakuraGraphics/Editor.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Fireburst.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Fireburst.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Healing.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Healing.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/MagicShot.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/MagicShot.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Petals.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Petals.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Slash.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Slash.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Spawn.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects/Spawn.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
 Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraEffects.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherBlue.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/ArcherRed.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneBlue.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneBlue.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneRed.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/DroneRed.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/GolemBlue.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/GolemBlue.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/GolemRed.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/GolemRed.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/WarriorBlue.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/WarriorBlue.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/WarriorRed.png,.png,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
-Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits/WarriorRed.png.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
 Assets/Assets/ArcaneTowers/SakuraGraphics/Resources/SakuraUnits.meta,.meta,B,Resources / runtime,Динамічне завантаження / включення в player; зберігається консервативно,Зберегти
 Assets/Assets/ArcaneTowers/SakuraGraphics/Resources.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
 Assets/Assets/ArcaneTowers/SakuraGraphics/Runtime.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
@@ -807,14 +759,20 @@ Assets/TutorialInfo/StyleSheets/ReadmeEditorLight.uss.meta,.meta,B,Assets/Readme
 Assets/TutorialInfo/StyleSheets.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
 Assets/TutorialInfo.meta,.meta,E,Див. обґрунтування,Відсутність вхідного GUID не доводить невикористання; залишити,Зберегти
 Audit/baseline.json,.json,C,Audit / maintenance,"Added audit documentation, verification evidence or Editor validator",Keep
+Audit/duplicate_candidates.json,.json,C,Audit / maintenance,Current evidence and reports,Keep
+Audit/duplicate_cleanup_plan.json,.json,C,Audit / maintenance,Current evidence and reports,Keep
+Audit/duplicate_cleanup_verification.json,.json,C,Audit / maintenance,Current evidence and reports,Keep
+Audit/duplicate_removals.json,.json,C,Audit / maintenance,Current evidence and reports,Keep
 Audit/dynamic_loading.txt,.txt,C,Audit / maintenance,"Added audit documentation, verification evidence or Editor validator",Keep
 Audit/editmode_integration.txt,.txt,C,Audit / maintenance,"Added audit documentation, verification evidence or Editor validator",Keep
 Audit/final_source_inventory.csv,.csv,C,Audit / maintenance,"Added audit documentation, verification evidence or Editor validator",Keep
 Audit/guid_findings.json,.json,C,Audit / maintenance,"Added audit documentation, verification evidence or Editor validator",Keep
 Audit/guid_package_resolution.json,.json,C,Audit / maintenance,"Added audit documentation, verification evidence or Editor validator",Keep
+Audit/LATEST_VARIANTS.md,.md,C,Audit / maintenance,Current evidence and reports,Keep
 Audit/local_generated_inventory.csv,.csv,C,Audit / maintenance,"Added audit documentation, verification evidence or Editor validator",Keep
 Audit/local_inventory_summary.json,.json,C,Audit / maintenance,"Added audit documentation, verification evidence or Editor validator",Keep
 Audit/playmode_integration.txt,.txt,C,Audit / maintenance,"Added audit documentation, verification evidence or Editor validator",Keep
+Audit/removed_duplicate_files.txt,.txt,C,Audit / maintenance,Current evidence and reports,Keep
 Audit/SCENE_INVENTORY.md,.md,C,Audit / maintenance,"Added audit documentation, verification evidence or Editor validator",Keep
 Audit/scene_objects.json,.json,C,Audit / maintenance,"Added audit documentation, verification evidence or Editor validator",Keep
 Audit/secret_scan.json,.json,C,Audit / maintenance,"Added audit documentation, verification evidence or Editor validator",Keep
